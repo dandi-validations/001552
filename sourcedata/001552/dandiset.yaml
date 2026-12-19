@@ -1,0 +1,100 @@
+'@context': https://raw.githubusercontent.com/dandi/schema/master/releases/0.6.10/context.json
+about: []
+access:
+- schemaKey: AccessRequirements
+  status: dandi:OpenAccess
+assetsSummary:
+  numberOfBytes: 0
+  numberOfFiles: 0
+  schemaKey: AssetsSummary
+citation: Floeder, Joseph R; Jeong, Huijeong; Mohebi, Ali; Namboodiri, Vijay Mohan
+  K (2025) Floeder et al (2025) Mesolimbic dopamine ramps reflect environmental timescales
+  (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/001552/draft
+contributor:
+- email: jfloeder@fordham.edu
+  identifier: 0000-0002-6800-7730
+  includeInCitation: true
+  name: Floeder, Joseph R
+  roleName:
+  - dcite:Author
+  - dcite:ContactPerson
+  schemaKey: Person
+- identifier: 0000-0003-1219-4191
+  includeInCitation: true
+  name: Jeong, Huijeong
+  roleName:
+  - dcite:Author
+  schemaKey: Person
+- identifier: 0000-0001-7291-3448
+  includeInCitation: true
+  name: Mohebi, Ali
+  roleName:
+  - dcite:Author
+  schemaKey: Person
+- email: VijayMohan.KNamboodiri@ucsf.edu
+  identifier: 0000-0002-6674-610X
+  includeInCitation: true
+  name: Namboodiri, Vijay Mohan K
+  roleName:
+  - dcite:ContactPerson
+  - dcite:Author
+  schemaKey: Person
+- awardNumber: R01MH129582
+  identifier: https://ror.org/04xeg9z08
+  name: National Institute of Mental Health
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- awardNumber: R00MH118422
+  identifier: https://ror.org/04xeg9z08
+  name: National Institute of Mental Health
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- awardNumber: GRFP
+  identifier: https://ror.org/021nxhr62
+  name: National Science Foundation
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- awardNumber: Alfred P Sloan Fellowship
+  identifier: https://ror.org/052csg198
+  name: Alfred P. Sloan Foundation
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- awardNumber: Pew Biomedical Scholarship
+  name: Pew Charitable Trusts
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- awardNumber: Scott Alan Myers Endowed Professorship
+  identifier: https://ror.org/043mz5j54
+  name: UCSF
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- awardNumber: Discovery Fellowship
+  identifier: https://ror.org/043mz5j54
+  name: UCSF
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+dateCreated: '2025-08-21T22:20:48.298999+00:00'
+description: 'This dataset includes dLight fiber photometry and behavioral data from
+  Floeder et al., 2025: "Mesolimbic dopamine ramps reflect environmental timescales."'
+ethicsApproval: []
+id: DANDI:001552/draft
+identifier: DANDI:001552
+license:
+- spdx:CC-BY-4.0
+manifestLocation:
+- https://api.dandiarchive.org/api/dandisets/001552/versions/draft/assets/
+name: Floeder et al (2025) Mesolimbic dopamine ramps reflect environmental timescales
+relatedResource: []
+repository: https://dandiarchive.org
+schemaKey: Dandiset
+schemaVersion: 0.6.10
+url: https://dandiarchive.org/dandiset/001552/draft
+version: draft
+wasGeneratedBy: []
